@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa do Mundo 2026 - Canadá, USA e México</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="logo">🏆 Copa 2026</div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#selecoes">Seleções</a></li>
+                    <li><a href="#calendario">Calendário</a></li>
+                    <li><a href="#estadios">Estádios</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Copa do Mundo 2026</h1>
+            <p>A primeira Copa do Mundo conjunta na história!</p>
+            <p class="hero-subtitle">Canadá 🇨🇦 • USA 🇺🇸 • México 🇲🇽</p>
+            <button class="cta-button" onclick="document.getElementById('sobre').scrollIntoView({behavior: 'smooth'})">Descubra Mais</button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre a Copa 2026</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="icon">📅</div>
+                    <h3>Período</h3>
+                    <p>Junho a Julho de 2026</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🌍</div>
+                    <h3>Sedes</h3>
+                    <p>3 países anfitriões</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">⚽</div>
+                    <h3>Seleções</h3>
+                    <p>48 equipes participantes</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🏟️</div>
+                    <h3>Estádios</h3>
+                    <p>16 estádios modernos</p>
+                </div>
+            </div>
+            <div class="sobre-detalhes">
+                <h3>Informações Principais</h3>
+                <p><strong>Primeira vez na história:</strong> A Copa do Mundo será disputada em três países simultaneamente - Canadá, Estados Unidos e México.</p>
+                <p><strong>Formato inovador:</strong> 48 seleções divididas em 12 grupos de 4 equipes cada, gerando mais jogos e mais emoção.</p>
+                <p><strong>Oportunidade histórica:</strong> Será a maior Copa do Mundo jamais disputada com o maior número de participantes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seleções -->
+    <section id="selecoes" class="selecoes">
+        <div class="container">
+            <h2>Seleções Participantes</h2>
+            <div class="filtro-grupos">
+                <button class="filtro-btn active" onclick="filtrarGrupo('todos')">Todos os Grupos</button>
+                <button class="filtro-btn" onclick="filtrarGrupo('A')">Grupo A</button>
+                <button class="filtro-btn" onclick="filtrarGrupo('B')">Grupo B</button>
+                <button class="filtro-btn" onclick="filtrarGrupo('C')">Grupo C</button>
+                <button class="filtro-btn" onclick="filtrarGrupo('D')">Grupo D</button>
+                <button class="filtro-btn" onclick="filtrarGrupo('L')">Grupo L</button>
+            </div>
+            <div class="grupos-container" id="gruposContainer">
+                <!-- Grupos serão inseridos aqui via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendário -->
+    <section id="calendario" class="calendario">
+        <div class="container">
+            <h2>Cronograma</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Junho 2026</div>
+                    <h3>Fase de Grupos</h3>
+                    <p>Início da competição com 64 jogos na primeira fase</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">19 Jun - 6 Jul</div>
+                    <h3>Jogo 1 a 48</h3>
+                    <p>Todos os confrontos da primeira fase</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">7 Jul - 12 Jul</div>
+                    <h3>Oitavas de Final</h3>
+                    <p>16 seleções em busca das semifinais</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">13 Jul - 14 Jul</div>
+                    <h3>Quartas de Final</h3>
+                    <p>As 8 melhores equipes em ação</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">15 Jul - 16 Jul</div>
+                    <h3>Semifinais</h3>
+                    <p>As 4 equipes mais fortes do torneio</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">19 Julho 2026</div>
+                    <h3>Grande Final</h3>
+                    <p>O campeão do mundo será coroado!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estádios -->
+    <section id="estadios" class="estadios">
+        <div class="container">
+            <h2>Estádios Anfitriões</h2>
+            <div class="estadios-grid" id="stadiumsGrid">
+                <!-- Estádios serão inseridos aqui via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Copa 2026</h3>
+                    <p>O maior evento de futebol do mundo</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Países Anfitriões</h3>
+                    <p>🇨🇦 Canadá<br>🇺🇸 Estados Unidos<br>🇲🇽 México</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Informações</h3>
+                    <p>48 Seleções | 16 Estádios | 80 Jogos</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Copa do Mundo | Site Informativo</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
